@@ -165,5 +165,10 @@
     render();
   </script>
   <footer class="copy">© 2027 Jose Antonio Torres Vivas (JATv) — Todos los derechos reservados. Prohibida su reproducción sin autorización.</footer>
+  <script>
+  if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+  }
+</script>
 </body>
 </html>
